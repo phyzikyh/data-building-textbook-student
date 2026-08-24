@@ -1,0 +1,242 @@
+# 6주차 연습문제
+
+각 문항에서 가장 적절한 답 하나를 선택하세요. 선택 버튼은 다시 클릭하거나 다른 선택지를 눌러 변경할 수 있습니다.
+
+**1.** 데이터 정제(cleaning)의 목적은?
+
+<label class="quiz-choice"><input type="radio" name="week06-q1" value="1"> <span>① 데이터를 늘린다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q1" value="2"> <span>② 지저분한 데이터를 학습 가능한 깨끗한 데이터로 다듬는다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q1" value="3"> <span>③ 모델을 배포한다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q1" value="4"> <span>④ 웹을 만든다</span></label>
+
+---
+
+**2.** NIA 가이드라인이 정제에 앞서 요구하는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week06-q2" value="1"> <span>① 모델 학습</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q2" value="2"> <span>② 유형별 정제 가이드라인을 먼저 작성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q2" value="3"> <span>③ 데이터 삭제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q2" value="4"> <span>④ 서버 증설</span></label>
+
+---
+
+**3.** 같은 레코드가 여러 번 저장된 문제를 해결하는 작업은?
+
+<label class="quiz-choice"><input type="radio" name="week06-q3" value="1"> <span>① 타입 변환</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q3" value="2"> <span>② 중복 제거</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q3" value="3"> <span>③ 결측 대치</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q3" value="4"> <span>④ 인덱싱</span></label>
+
+---
+
+**4.** 앞뒤 공백을 없애는 SQL 함수는?
+
+<label class="quiz-choice"><input type="radio" name="week06-q4" value="1"> <span>① TRIM</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q4" value="2"> <span>② SUM</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q4" value="3"> <span>③ COUNT</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q4" value="4"> <span>④ JOIN</span></label>
+
+---
+
+**5.** 대소문자를 통일할 때 쓰는 함수는?
+
+<label class="quiz-choice"><input type="radio" name="week06-q5" value="1"> <span>① TRIM</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q5" value="2"> <span>② UPPER/LOWER</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q5" value="3"> <span>③ CAST</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q5" value="4"> <span>④ AVG</span></label>
+
+---
+
+**6.** 문자로 저장된 "1200"을 정수로 바꾸는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week06-q6" value="1"> <span>① 결측 대치</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q6" value="2"> <span>② 타입 변환(CAST)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q6" value="3"> <span>③ 중복 제거</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q6" value="4"> <span>④ 정규화</span></label>
+
+---
+
+**7.** 결측이 있는 행을 아예 버리는 처리 방식은?
+
+<label class="quiz-choice"><input type="radio" name="week06-q7" value="1"> <span>① 대치</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q7" value="2"> <span>② 삭제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q7" value="3"> <span>③ 표준화</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q7" value="4"> <span>④ 인덱싱</span></label>
+
+---
+
+**8.** 결측을 평균·중앙값 등으로 채우는 처리 방식은?
+
+<label class="quiz-choice"><input type="radio" name="week06-q8" value="1"> <span>① 삭제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q8" value="2"> <span>② 대치(imputation)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q8" value="3"> <span>③ 중복 제거</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q8" value="4"> <span>④ 조인</span></label>
+
+---
+
+**9.** 결측을 대체값으로 바꾸는 SQL 함수는?
+
+<label class="quiz-choice"><input type="radio" name="week06-q9" value="1"> <span>① COALESCE</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q9" value="2"> <span>② DISTINCT</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q9" value="3"> <span>③ TRIM</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q9" value="4"> <span>④ COUNT</span></label>
+
+---
+
+**10.** "남/M/male"을 '남'으로 통일하는 데 쓰는 SQL 구문은?
+
+<label class="quiz-choice"><input type="radio" name="week06-q10" value="1"> <span>① CASE WHEN</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q10" value="2"> <span>② GROUP BY</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q10" value="3"> <span>③ ORDER BY</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q10" value="4"> <span>④ LIMIT</span></label>
+
+---
+
+**11.** 결측을 무조건 삭제할 때 생길 수 있는 부작용은?
+
+<label class="quiz-choice"><input type="radio" name="week06-q11" value="1"> <span>① 데이터 증가</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q11" value="2"> <span>② 데이터가 줄고 편향이 생길 수 있음</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q11" value="3"> <span>③ 속도 저하만</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q11" value="4"> <span>④ 없음</span></label>
+
+---
+
+**12.** 정제에서 "원본을 직접 훼손하지 않는다"는 원칙의 이유는?
+
+<label class="quiz-choice"><input type="radio" name="week06-q12" value="1"> <span>① 속도 향상</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q12" value="2"> <span>② 기준이 틀렸을 때 재정제할 수 있어서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q12" value="3"> <span>③ 저장 공간 절약</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q12" value="4"> <span>④ 관련 없음</span></label>
+
+---
+
+**13.** 원본 보존과 정제 결과 분리에 도움이 되는 4주차 개념은?
+
+<label class="quiz-choice"><input type="radio" name="week06-q13" value="1"> <span>① 인덱스</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q13" value="2"> <span>② 스테이징/프로덕션 분리</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q13" value="3"> <span>③ 크롤링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q13" value="4"> <span>④ 페이지네이션</span></label>
+
+---
+
+**14.** `CREATE TABLE clean AS SELECT ...`의 효과는?
+
+<label class="quiz-choice"><input type="radio" name="week06-q14" value="1"> <span>① 원본 삭제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q14" value="2"> <span>② SELECT 결과로 새 테이블 생성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q14" value="3"> <span>③ 인덱스 생성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q14" value="4"> <span>④ 트랜잭션 취소</span></label>
+
+---
+
+**15.** `UPDATE`에서 `WHERE`를 빠뜨리면?
+
+<label class="quiz-choice"><input type="radio" name="week06-q15" value="1"> <span>① 아무 일도 없음</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q15" value="2"> <span>② 모든 행이 바뀜</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q15" value="3"> <span>③ 오류로 중단</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q15" value="4"> <span>④ 테이블 삭제</span></label>
+
+---
+
+**16.** `UPDATE` 실행 전 권장되는 안전 습관은?
+
+<label class="quiz-choice"><input type="radio" name="week06-q16" value="1"> <span>① 바로 실행</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q16" value="2"> <span>② 같은 조건으로 SELECT를 먼저 확인</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q16" value="3"> <span>③ 인덱스 삭제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q16" value="4"> <span>④ 서버 재시작</span></label>
+
+---
+
+**17.** 공백을 정리하기 전에 중복 제거를 하면 생기는 문제는?
+
+<label class="quiz-choice"><input type="radio" name="week06-q17" value="1"> <span>① &quot;서울 &quot;과 &quot;서울&quot;이 다른 값으로 취급되어 중복이 안 걸러짐</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q17" value="2"> <span>② 속도 향상</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q17" value="3"> <span>③ 문제 없음</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q17" value="4"> <span>④ 데이터 증가</span></label>
+
+---
+
+**18.** "과도한 정제"의 위험으로 알맞은 것은?
+
+<label class="quiz-choice"><input type="radio" name="week06-q18" value="1"> <span>① 중요한 정보(드문 사례&#183;실제 분포)를 잃을 수 있음</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q18" value="2"> <span>② 속도만 느려짐</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q18" value="3"> <span>③ 위험 없음</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q18" value="4"> <span>④ 데이터가 늘어남</span></label>
+
+---
+
+**19.** 정제 결과를 검증하는 좋은 방법은?
+
+<label class="quiz-choice"><input type="radio" name="week06-q19" value="1"> <span>① 정제 후 다시 EDA로 전후를 비교</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q19" value="2"> <span>② 검증 불필요</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q19" value="3"> <span>③ 원본 삭제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q19" value="4"> <span>④ 인덱스 생성</span></label>
+
+---
+
+**20.** 정제가 자동화하기 어려운 근본 이유는?
+
+<label class="quiz-choice"><input type="radio" name="week06-q20" value="1"> <span>① 데이터가 작아서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q20" value="2"> <span>② 많은 결정이 데이터의 맥락&#183;도메인 이해를 요구해서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q20" value="3"> <span>③ SQL이 없어서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week06-q20" value="4"> <span>④ 이유 없음</span></label>
+

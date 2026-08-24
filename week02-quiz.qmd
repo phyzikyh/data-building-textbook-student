@@ -1,0 +1,242 @@
+# 2주차 연습문제
+
+각 문항에서 가장 적절한 답 하나를 선택하세요. 선택 버튼은 다시 클릭하거나 다른 선택지를 눌러 변경할 수 있습니다.
+
+**1.** 데이터 수집 전략을 세울 때 가장 먼저 고려해야 하는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week02-q1" value="1"> <span>① 저장 용량</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q1" value="2"> <span>② 만들려는 모델의 목적(임무 정의)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q1" value="3"> <span>③ 프로그래밍 언어</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q1" value="4"> <span>④ 서버 대수</span></label>
+
+---
+
+**2.** CSV·엑셀·관계형 테이블처럼 행과 열이 명확한 데이터는?
+
+<label class="quiz-choice"><input type="radio" name="week02-q2" value="1"> <span>① 비정형</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q2" value="2"> <span>② 반정형</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q2" value="3"> <span>③ 정형</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q2" value="4"> <span>④ 무정형</span></label>
+
+---
+
+**3.** JSON·XML처럼 형식은 있으나 필드가 유연한 데이터는?
+
+<label class="quiz-choice"><input type="radio" name="week02-q3" value="1"> <span>① 정형</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q3" value="2"> <span>② 반정형</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q3" value="3"> <span>③ 비정형</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q3" value="4"> <span>④ 이진형</span></label>
+
+---
+
+**4.** 이미지·음성·자유 텍스트처럼 고정 구조가 없는 데이터는?
+
+<label class="quiz-choice"><input type="radio" name="week02-q4" value="1"> <span>① 정형</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q4" value="2"> <span>② 반정형</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q4" value="3"> <span>③ 비정형</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q4" value="4"> <span>④ 표형</span></label>
+
+---
+
+**5.** NIA 가이드라인에 따르면 AI 학습용 데이터 구축 사업이 주로 다루는 데이터는?
+
+<label class="quiz-choice"><input type="radio" name="week02-q5" value="1"> <span>① 정형 데이터에 정답 부착</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q5" value="2"> <span>② 비정형&#183;반정형 데이터에 정답(GT) 부착</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q5" value="3"> <span>③ 오직 엑셀 파일</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q5" value="4"> <span>④ 로그 파일만</span></label>
+
+---
+
+**6.** 내부 데이터 소스의 예로 알맞은 것은?
+
+<label class="quiz-choice"><input type="radio" name="week02-q6" value="1"> <span>① 공공데이터포털</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q6" value="2"> <span>② 사내 고객 DB</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q6" value="3"> <span>③ 위키백과</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q6" value="4"> <span>④ 타사 공개 API</span></label>
+
+---
+
+**7.** 외부 데이터 소스의 예로 알맞지 않은 것은?
+
+<label class="quiz-choice"><input type="radio" name="week02-q7" value="1"> <span>① 공공데이터</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q7" value="2"> <span>② 웹 크롤링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q7" value="3"> <span>③ 오픈 데이터셋</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q7" value="4"> <span>④ 우리 회사 내부 로그</span></label>
+
+---
+
+**8.** 웹 크롤링 시 반드시 확인해야 하는 규칙 파일은?
+
+<label class="quiz-choice"><input type="radio" name="week02-q8" value="1"> <span>① index.html</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q8" value="2"> <span>② robots.txt</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q8" value="3"> <span>③ style.css</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q8" value="4"> <span>④ main.py</span></label>
+
+---
+
+**9.** "인터넷에 공개되어 있으면 마음대로 써도 된다"는 생각의 문제점은?
+
+<label class="quiz-choice"><input type="radio" name="week02-q9" value="1"> <span>① 항상 옳다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q9" value="2"> <span>② 저작권&#183;이용약관을 위반할 수 있다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q9" value="3"> <span>③ 속도가 느리다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q9" value="4"> <span>④ 용량이 크다</span></label>
+
+---
+
+**10.** 개인을 식별할 수 있는 정보를 다룰 때 필요한 조치는?
+
+<label class="quiz-choice"><input type="radio" name="week02-q10" value="1"> <span>① 그대로 저장</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q10" value="2"> <span>② 가명처리&#183;익명처리</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q10" value="3"> <span>③ 공개 게시</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q10" value="4"> <span>④ 삭제 금지</span></label>
+
+---
+
+**11.** 게브루 등이 제안한, 데이터의 출처·수집방법·용도·한계를 기록하는 표준 문서는?
+
+<label class="quiz-choice"><input type="radio" name="week02-q11" value="1"> <span>① 로그 파일</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q11" value="2"> <span>② 데이터시트(Datasheet)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q11" value="3"> <span>③ README</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q11" value="4"> <span>④ 라이선스 키</span></label>
+
+---
+
+**12.** 표본이 한쪽으로 치우치면 생기는 문제는?
+
+<label class="quiz-choice"><input type="radio" name="week02-q12" value="1"> <span>① 저장 공간 절약</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q12" value="2"> <span>② 모델이 편향을 학습함</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q12" value="3"> <span>③ 속도 향상</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q12" value="4"> <span>④ 아무 문제 없음</span></label>
+
+---
+
+**13.** 연령대별로 미리 비율을 정해 골고루 뽑는 표본추출 방법은?
+
+<label class="quiz-choice"><input type="radio" name="week02-q13" value="1"> <span>① 단순 무작위 추출</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q13" value="2"> <span>② 층화 추출</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q13" value="3"> <span>③ 편의 추출</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q13" value="4"> <span>④ 전수조사</span></label>
+
+---
+
+**14.** 표본추출의 편향은 1주차의 어떤 품질 지표와 직접 관련되는가?
+
+<label class="quiz-choice"><input type="radio" name="week02-q14" value="1"> <span>① 유일성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q14" value="2"> <span>② 다양성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q14" value="3"> <span>③ 완전성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q14" value="4"> <span>④ 정확성</span></label>
+
+---
+
+**15.** 세상에서 갓 가져온, 아직 손대지 않은 데이터를 부르는 말은?
+
+<label class="quiz-choice"><input type="radio" name="week02-q15" value="1"> <span>① 가공데이터</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q15" value="2"> <span>② 원시데이터(raw data)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q15" value="3"> <span>③ 라벨</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q15" value="4"> <span>④ 메타데이터</span></label>
+
+---
+
+**16.** 원시데이터를 보존하는 것이 중요한 이유는?
+
+<label class="quiz-choice"><input type="radio" name="week02-q16" value="1"> <span>① 저장 절약</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q16" value="2"> <span>② 가공 기준이 바뀌면 다시 시작할 수 있어서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q16" value="3"> <span>③ 속도 향상</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q16" value="4"> <span>④ 관련 없음</span></label>
+
+---
+
+**17.** 일정 시간 모아 두었다가 한꺼번에 처리하는 수집 방식은?
+
+<label class="quiz-choice"><input type="radio" name="week02-q17" value="1"> <span>① 실시간 수집</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q17" value="2"> <span>② 배치 수집</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q17" value="3"> <span>③ 능동학습</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q17" value="4"> <span>④ 크라우드소싱</span></label>
+
+---
+
+**18.** 많은 사람에게 소액을 주고 수집·라벨링을 맡기는 방식은?
+
+<label class="quiz-choice"><input type="radio" name="week02-q18" value="1"> <span>① 크라우드소싱</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q18" value="2"> <span>② 배치 처리</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q18" value="3"> <span>③ 정규화</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q18" value="4"> <span>④ 인덱싱</span></label>
+
+---
+
+**19.** 모델이 어려워하는 사례를 골라 집중적으로 모으는 전략은?
+
+<label class="quiz-choice"><input type="radio" name="week02-q19" value="1"> <span>① 능동학습(active learning)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q19" value="2"> <span>② 전수조사</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q19" value="3"> <span>③ 단순 무작위</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q19" value="4"> <span>④ 삭제</span></label>
+
+---
+
+**20.** 수집 단계에서 흔히 저지르는 실수가 아닌 것은?
+
+<label class="quiz-choice"><input type="radio" name="week02-q20" value="1"> <span>① 목적 없이 데이터부터 모으기</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q20" value="2"> <span>② 편향을 인식하지 못함</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q20" value="3"> <span>③ 법&#183;윤리를 뒤늦게 확인</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week02-q20" value="4"> <span>④ 임무 정의를 먼저 명확히 함</span></label>
+

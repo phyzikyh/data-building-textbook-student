@@ -1,0 +1,242 @@
+# 12주차 연습문제
+
+각 문항에서 가장 적절한 답 하나를 선택하세요. 선택 버튼은 다시 클릭하거나 다른 선택지를 눌러 변경할 수 있습니다.
+
+**1.** 라벨을 붙인 뒤에도 반드시 해야 하는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week12-q1" value="1"> <span>① 즉시 배포</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q1" value="2"> <span>② 라벨 신뢰성과 편향 검증</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q1" value="3"> <span>③ 데이터 삭제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q1" value="4"> <span>④ 압축</span></label>
+
+---
+
+**2.** 여러 작업자의 판단이 얼마나 일치하는지 재는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week12-q2" value="1"> <span>① 클래스 균형</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q2" value="2"> <span>② 작업자 간 일치도(IAA)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q2" value="3"> <span>③ 인덱스</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q2" value="4"> <span>④ 정규화</span></label>
+
+---
+
+**3.** 단순 일치율(percent agreement)의 함정은?
+
+<label class="quiz-choice"><input type="radio" name="week12-q3" value="1"> <span>① 계산이 어렵다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q3" value="2"> <span>② 우연히 맞은 것도 포함된다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q3" value="3"> <span>③ 느리다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q3" value="4"> <span>④ 없다</span></label>
+
+---
+
+**4.** 우연에 의한 일치를 걷어낸 일치도 지표는?
+
+<label class="quiz-choice"><input type="radio" name="week12-q4" value="1"> <span>① 평균</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q4" value="2"> <span>② 코헨의 카파</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q4" value="3"> <span>③ 표준편차</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q4" value="4"> <span>④ 면적</span></label>
+
+---
+
+**5.** 카파 공식 κ = (Po − Pe)/(1 − Pe)에서 Pe는?
+
+<label class="quiz-choice"><input type="radio" name="week12-q5" value="1"> <span>① 관측 일치율</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q5" value="2"> <span>② 우연 일치율</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q5" value="3"> <span>③ 최댓값</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q5" value="4"> <span>④ 결측률</span></label>
+
+---
+
+**6.** 카파 값이 1이면?
+
+<label class="quiz-choice"><input type="radio" name="week12-q6" value="1"> <span>① 우연 수준</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q6" value="2"> <span>② 완벽히 일치</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q6" value="3"> <span>③ 우연보다 나쁨</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q6" value="4"> <span>④ 계산 불가</span></label>
+
+---
+
+**7.** 보통 "쓸 만한 라벨"로 보는 카파의 기준은?
+
+<label class="quiz-choice"><input type="radio" name="week12-q7" value="1"> <span>① 0.1 이상</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q7" value="2"> <span>② 0.6 이상</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q7" value="3"> <span>③ 음수</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q7" value="4"> <span>④ 상관없음</span></label>
+
+---
+
+**8.** 이미지 바운딩 박스의 작업자 간 일치도는 무엇으로 재는가?
+
+<label class="quiz-choice"><input type="radio" name="week12-q8" value="1"> <span>① IoU</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q8" value="2"> <span>② TRIM</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q8" value="3"> <span>③ COUNT</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q8" value="4"> <span>④ CAST</span></label>
+
+---
+
+**9.** 각 클래스의 데이터 수가 심하게 차이 나는 문제는?
+
+<label class="quiz-choice"><input type="radio" name="week12-q9" value="1"> <span>① 클래스 균형</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q9" value="2"> <span>② 클래스 불균형</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q9" value="3"> <span>③ 완전성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q9" value="4"> <span>④ 유일성</span></label>
+
+---
+
+**10.** "정상 9,900 / 암 100" 데이터에서 무조건 정상이라 답하면?
+
+<label class="quiz-choice"><input type="radio" name="week12-q10" value="1"> <span>① 암을 잘 잡는다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q10" value="2"> <span>② 99% 정확도지만 암을 못 잡는다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q10" value="3"> <span>③ 오류난다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q10" value="4"> <span>④ 균형이 좋다</span></label>
+
+---
+
+**11.** 클래스 불균형을 진단하는 SQL은?
+
+<label class="quiz-choice"><input type="radio" name="week12-q11" value="1"> <span>① TRIM</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q11" value="2"> <span>② GROUP BY label + COUNT</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q11" value="3"> <span>③ CAST</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q11" value="4"> <span>④ JOIN만</span></label>
+
+---
+
+**12.** 편향(bias)은 1주차의 어떤 품질 지표와 직결되는가?
+
+<label class="quiz-choice"><input type="radio" name="week12-q12" value="1"> <span>① 유일성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q12" value="2"> <span>② 다양성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q12" value="3"> <span>③ 완전성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q12" value="4"> <span>④ 정확성</span></label>
+
+---
+
+**13.** 편향 점검의 본질은?
+
+<label class="quiz-choice"><input type="radio" name="week12-q13" value="1"> <span>① 데이터 삭제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q13" value="2"> <span>② 민감 속성별 분포를 집계&#183;비교</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q13" value="3"> <span>③ 인덱싱</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q13" value="4"> <span>④ 크롤링</span></label>
+
+---
+
+**14.** 여러 작업자의 라벨에서 최종 라벨을 정하는 흔한 방법은?
+
+<label class="quiz-choice"><input type="radio" name="week12-q14" value="1"> <span>① 다수결(majority vote)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q14" value="2"> <span>② 무작위 삭제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q14" value="3"> <span>③ 압축</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q14" value="4"> <span>④ 인덱싱</span></label>
+
+---
+
+**15.** 데이터 수집 과정에서 특정 집단이 과다·과소 포함되는 편향은?
+
+<label class="quiz-choice"><input type="radio" name="week12-q15" value="1"> <span>① 선택 편향</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q15" value="2"> <span>② 라벨 편향</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q15" value="3"> <span>③ 역사적 편향</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q15" value="4"> <span>④ 없음</span></label>
+
+---
+
+**16.** 라벨링 과정에서 작업자 편견이 스며든 편향은?
+
+<label class="quiz-choice"><input type="radio" name="week12-q16" value="1"> <span>① 선택 편향</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q16" value="2"> <span>② 라벨 편향</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q16" value="3"> <span>③ 역사적 편향</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q16" value="4"> <span>④ 없음</span></label>
+
+---
+
+**17.** 편향 점검에서 바람직한 태도는?
+
+<label class="quiz-choice"><input type="radio" name="week12-q17" value="1"> <span>① 편향을 숨긴다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q17" value="2"> <span>② 편향의 위치&#183;정도를 투명하게 드러낸다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q17" value="3"> <span>③ 무시한다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q17" value="4"> <span>④ 데이터를 지운다</span></label>
+
+---
+
+**18.** 데이터셋 특성·한계를 문서로 남기는 것(2주차)은?
+
+<label class="quiz-choice"><input type="radio" name="week12-q18" value="1"> <span>① 데이터시트</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q18" value="2"> <span>② 인덱스</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q18" value="3"> <span>③ 트리거</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q18" value="4"> <span>④ 커서</span></label>
+
+---
+
+**19.** 낮은 일치도가 반드시 뜻하는 것은 아닌 것은?
+
+<label class="quiz-choice"><input type="radio" name="week12-q19" value="1"> <span>① 작업자의 잘못</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q19" value="2"> <span>② 작업 자체가 어렵거나 애매함</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q19" value="3"> <span>③ 가이드라인 모호</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q19" value="4"> <span>④ 재교육 필요 신호</span></label>
+
+---
+
+**20.** 이 주의 라벨 검증 세 축이 아닌 것은?
+
+<label class="quiz-choice"><input type="radio" name="week12-q20" value="1"> <span>① 작업자 간 일치도</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q20" value="2"> <span>② 클래스 균형</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q20" value="3"> <span>③ 편향 점검</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week12-q20" value="4"> <span>④ 웹 크롤링 속도</span></label>
+

@@ -1,0 +1,242 @@
+# 10주차 연습문제
+
+각 문항에서 가장 적절한 답 하나를 선택하세요. 선택 버튼은 다시 클릭하거나 다른 선택지를 눌러 변경할 수 있습니다.
+
+**1.** 이미지 라벨링을 한 문장으로 설명하면?
+
+<label class="quiz-choice"><input type="radio" name="week10-q1" value="1"> <span>① 이미지를 삭제하는 일</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q1" value="2"> <span>② 컴퓨터에게 그림의 내용&#183;위치를 표시해 주는 일</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q1" value="3"> <span>③ 이미지를 압축하는 일</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q1" value="4"> <span>④ 화면을 켜는 일</span></label>
+
+---
+
+**2.** 컴퓨터에게 이미지는 근본적으로 무엇인가?
+
+<label class="quiz-choice"><input type="radio" name="week10-q2" value="1"> <span>① 텍스트</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q2" value="2"> <span>② 픽셀(숫자)의 격자</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q2" value="3"> <span>③ 소리</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q2" value="4"> <span>④ 표</span></label>
+
+---
+
+**3.** 사진 전체에 범주 하나만 붙이는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week10-q3" value="1"> <span>① 검출</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q3" value="2"> <span>② 분할</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q3" value="3"> <span>③ 이미지 분류</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q3" value="4"> <span>④ NER</span></label>
+
+---
+
+**4.** 대상마다 사각형과 범주를 붙이는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week10-q4" value="1"> <span>① 분류</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q4" value="2"> <span>② 객체 검출</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q4" value="3"> <span>③ 회귀</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q4" value="4"> <span>④ 랭킹</span></label>
+
+---
+
+**5.** 픽셀 단위로 대상을 구분하는 가장 정밀한 방식은?
+
+<label class="quiz-choice"><input type="radio" name="week10-q5" value="1"> <span>① 분류</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q5" value="2"> <span>② 검출</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q5" value="3"> <span>③ 의미 분할</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q5" value="4"> <span>④ NER</span></label>
+
+---
+
+**6.** COCO 형식의 바운딩 박스는 무엇으로 표현되는가?
+
+<label class="quiz-choice"><input type="radio" name="week10-q6" value="1"> <span>① (x, y, w, h)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q6" value="2"> <span>② (r, g, b)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q6" value="3"> <span>③ (위도, 경도)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q6" value="4"> <span>④ (이름, 나이)</span></label>
+
+---
+
+**7.** 이미지 좌표계의 원점(0,0)은 어디인가?
+
+<label class="quiz-choice"><input type="radio" name="week10-q7" value="1"> <span>① 화면 중앙</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q7" value="2"> <span>② 왼쪽 위 모서리</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q7" value="3"> <span>③ 오른쪽 아래</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q7" value="4"> <span>④ 왼쪽 아래</span></label>
+
+---
+
+**8.** `(x, y)`가 의미하는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week10-q8" value="1"> <span>① 박스 중심</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q8" value="2"> <span>② 박스 왼쪽 위 꼭짓점</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q8" value="3"> <span>③ 박스 오른쪽 아래</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q8" value="4"> <span>④ 이미지 크기</span></label>
+
+---
+
+**9.** 박스의 오른쪽 아래 꼭짓점 좌표는?
+
+<label class="quiz-choice"><input type="radio" name="week10-q9" value="1"> <span>① (x, y)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q9" value="2"> <span>② (x+w, y+h)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q9" value="3"> <span>③ (w, h)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q9" value="4"> <span>④ (x−w, y−h)</span></label>
+
+---
+
+**10.** 바운딩 박스의 면적을 구하는 식은?
+
+<label class="quiz-choice"><input type="radio" name="week10-q10" value="1"> <span>① x+y</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q10" value="2"> <span>② w&#215;h</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q10" value="3"> <span>③ x&#215;y</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q10" value="4"> <span>④ w+h</span></label>
+
+---
+
+**11.** 두 박스가 얼마나 겹치는지 재는 지표는?
+
+<label class="quiz-choice"><input type="radio" name="week10-q11" value="1"> <span>① 면적</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q11" value="2"> <span>② IoU</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q11" value="3"> <span>③ 평균</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q11" value="4"> <span>④ 표준편차</span></label>
+
+---
+
+**12.** IoU가 1에 가깝다는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week10-q12" value="1"> <span>① 전혀 안 겹침</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q12" value="2"> <span>② 거의 완벽히 겹침</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q12" value="3"> <span>③ 박스가 없음</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q12" value="4"> <span>④ 오류</span></label>
+
+---
+
+**13.** 이미지 라벨을 저장할 때 권장되는 구조는?
+
+<label class="quiz-choice"><input type="radio" name="week10-q13" value="1"> <span>① 한 테이블에 모두</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q13" value="2"> <span>② 이미지&#183;범주&#183;박스로 분리(1:다)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q13" value="3"> <span>③ 텍스트 파일 하나</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q13" value="4"> <span>④ 저장 안 함</span></label>
+
+---
+
+**14.** `CHECK(w>0 AND h>0)` 제약의 목적은?
+
+<label class="quiz-choice"><input type="radio" name="week10-q14" value="1"> <span>① 속도 향상</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q14" value="2"> <span>② 너비&#183;높이가 0&#183;음수인 잘못된 박스 차단</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q14" value="3"> <span>③ 색상 지정</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q14" value="4"> <span>④ 정렬</span></label>
+
+---
+
+**15.** "박스의 x+w가 이미지 너비를 넘음"은 어떤 문제인가?
+
+<label class="quiz-choice"><input type="radio" name="week10-q15" value="1"> <span>① 완전성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q15" value="2"> <span>② 경계 이탈(유효성 오류)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q15" value="3"> <span>③ 중복</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q15" value="4"> <span>④ 다양성</span></label>
+
+---
+
+**16.** 실제 COCO 데이터셋의 세 구성 요소에 해당하지 않는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week10-q16" value="1"> <span>① images</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q16" value="2"> <span>② categories</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q16" value="3"> <span>③ annotations</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q16" value="4"> <span>④ passwords</span></label>
+
+---
+
+**17.** 좋은 바운딩 박스의 기준으로 알맞은 것은?
+
+<label class="quiz-choice"><input type="radio" name="week10-q17" value="1"> <span>① 대상을 감싸는 가장 작은 사각형</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q17" value="2"> <span>② 최대한 크게</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q17" value="3"> <span>③ 대상보다 작게</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q17" value="4"> <span>④ 무작위</span></label>
+
+---
+
+**18.** 이미지를 좌우로 뒤집는 데이터 증강을 할 때 함께 처리해야 하는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week10-q18" value="1"> <span>① 아무것도 안 함</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q18" value="2"> <span>② 바운딩 박스도 함께 변형</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q18" value="3"> <span>③ 파일명만 변경</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q18" value="4"> <span>④ 색상만 변경</span></label>
+
+---
+
+**19.** 이미지 라벨링에서 특히 조심해야 할 것은?
+
+<label class="quiz-choice"><input type="radio" name="week10-q19" value="1"> <span>① 얼굴&#183;번호판 등 개인정보</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q19" value="2"> <span>② 파일 크기</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q19" value="3"> <span>③ 폰트</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q19" value="4"> <span>④ 배경 음악</span></label>
+
+---
+
+**20.** IoU 개념이 이후 어떤 주차와 연결되는가?
+
+<label class="quiz-choice"><input type="radio" name="week10-q20" value="1"> <span>① 크롤링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q20" value="2"> <span>② 작업자 간 일치도&#183;라벨 품질 평가</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q20" value="3"> <span>③ 인덱싱</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week10-q20" value="4"> <span>④ 페이지네이션</span></label>
+

@@ -1,0 +1,242 @@
+# 7주차 연습문제
+
+각 문항에서 가장 적절한 답 하나를 선택하세요. 선택 버튼은 다시 클릭하거나 다른 선택지를 눌러 변경할 수 있습니다.
+
+**1.** 검증을 자동화하는 주된 이유는?
+
+<label class="quiz-choice"><input type="radio" name="week07-q1" value="1"> <span>① 코드를 늘리려고</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q1" value="2"> <span>② 사람이 매번 대량 데이터를 눈으로 볼 수 없어서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q1" value="3"> <span>③ 속도를 늦추려고</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q1" value="4"> <span>④ 데이터를 삭제하려고</span></label>
+
+---
+
+**2.** "일찍, 자주 검증하라"는 원칙의 근거는?
+
+<label class="quiz-choice"><input type="radio" name="week07-q2" value="1"> <span>① 문제를 늦게 발견할수록 손해가 커지므로</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q2" value="2"> <span>② 검증은 느릴수록 좋아서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q2" value="3"> <span>③ 규칙이 필요 없어서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q2" value="4"> <span>④ 관련 없음</span></label>
+
+---
+
+**3.** "나이는 0~120", "이메일에 @ 포함"처럼 미리 아는 규칙 점검은?
+
+<label class="quiz-choice"><input type="radio" name="week07-q3" value="1"> <span>① 알려지지 않은 문제 탐지</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q3" value="2"> <span>② 알려진 문제 검증</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q3" value="3"> <span>③ 모델링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q3" value="4"> <span>④ 크롤링</span></label>
+
+---
+
+**4.** "데이터량이 평소의 1/10로 급감"을 감지하는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week07-q4" value="1"> <span>① 알려진 문제 검증</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q4" value="2"> <span>② 알려지지 않은 문제 탐지</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q4" value="3"> <span>③ 타입 변환</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q4" value="4"> <span>④ 인덱싱</span></label>
+
+---
+
+**5.** 예상 밖 변화를 감지하는, 데이터 품질의 비밀의 핵심 개념은?
+
+<label class="quiz-choice"><input type="radio" name="week07-q5" value="1"> <span>① 데이터 관측성(observability)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q5" value="2"> <span>② 페이지네이션</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q5" value="3"> <span>③ 트랜잭션</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q5" value="4"> <span>④ 정규화</span></label>
+
+---
+
+**6.** 빈 값을 금지하는 제약 조건은?
+
+<label class="quiz-choice"><input type="radio" name="week07-q6" value="1"> <span>① UNIQUE</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q6" value="2"> <span>② NOT NULL</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q6" value="3"> <span>③ CHECK</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q6" value="4"> <span>④ FOREIGN KEY</span></label>
+
+---
+
+**7.** 중복을 금지하는 제약 조건은?
+
+<label class="quiz-choice"><input type="radio" name="week07-q7" value="1"> <span>① NOT NULL</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q7" value="2"> <span>② UNIQUE</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q7" value="3"> <span>③ CHECK</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q7" value="4"> <span>④ DEFAULT</span></label>
+
+---
+
+**8.** 값의 범위·허용값을 강제하는 제약 조건은?
+
+<label class="quiz-choice"><input type="radio" name="week07-q8" value="1"> <span>① CHECK</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q8" value="2"> <span>② UNIQUE</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q8" value="3"> <span>③ NOT NULL</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q8" value="4"> <span>④ PRIMARY KEY</span></label>
+
+---
+
+**9.** "주문의 회원번호는 회원표에 존재해야 한다"를 강제하는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week07-q9" value="1"> <span>① CHECK</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q9" value="2"> <span>② FOREIGN KEY</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q9" value="3"> <span>③ UNIQUE</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q9" value="4"> <span>④ NOT NULL</span></label>
+
+---
+
+**10.** `CHECK(age BETWEEN 0 AND 120)`은 어떤 품질 지표를 지키는가?
+
+<label class="quiz-choice"><input type="radio" name="week07-q10" value="1"> <span>① 유효성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q10" value="2"> <span>② 유일성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q10" value="3"> <span>③ 다양성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q10" value="4"> <span>④ 완전성</span></label>
+
+---
+
+**11.** 제약 조건을 어긴 삽입이 발생시키는 예외는?
+
+<label class="quiz-choice"><input type="radio" name="week07-q11" value="1"> <span>① ValueError</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q11" value="2"> <span>② sqlite3.IntegrityError</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q11" value="3"> <span>③ KeyError</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q11" value="4"> <span>④ TypeError</span></label>
+
+---
+
+**12.** SQLite에서 외래키 제약을 실제로 적용하려면?
+
+<label class="quiz-choice"><input type="radio" name="week07-q12" value="1"> <span>① 자동 적용됨</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q12" value="2"> <span>② PRAGMA foreign_keys = ON 필요</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q12" value="3"> <span>③ 불가능</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q12" value="4"> <span>④ 인덱스 필요</span></label>
+
+---
+
+**13.** 검증 테스트의 본질을 가장 잘 설명한 것은?
+
+<label class="quiz-choice"><input type="radio" name="week07-q13" value="1"> <span>① 데이터를 삭제한다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q13" value="2"> <span>② 문제가 있는 행의 개수를 세는 쿼리다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q13" value="3"> <span>③ 모델을 학습한다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q13" value="4"> <span>④ 화면을 그린다</span></label>
+
+---
+
+**14.** 검증 결과 문제 행 개수가 0이면?
+
+<label class="quiz-choice"><input type="radio" name="week07-q14" value="1"> <span>① 실패</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q14" value="2"> <span>② 통과</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q14" value="3"> <span>③ 중단</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q14" value="4"> <span>④ 롤백</span></label>
+
+---
+
+**15.** "치명(fatal)" 심각도 검증이 실패하면 보통 어떻게 하는가?
+
+<label class="quiz-choice"><input type="radio" name="week07-q15" value="1"> <span>① 무시</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q15" value="2"> <span>② 파이프라인을 중단한다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q15" value="3"> <span>③ 데이터를 늘린다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q15" value="4"> <span>④ 인덱스를 만든다</span></label>
+
+---
+
+**16.** 특정 사건(삽입·수정·삭제)에 자동 실행되는 규칙은?
+
+<label class="quiz-choice"><input type="radio" name="week07-q16" value="1"> <span>① 인덱스</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q16" value="2"> <span>② 트리거(trigger)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q16" value="3"> <span>③ 커서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q16" value="4"> <span>④ 조인</span></label>
+
+---
+
+**17.** 트리거를 남용하면 생기는 단점은?
+
+<label class="quiz-choice"><input type="radio" name="week07-q17" value="1"> <span>① 속도 향상</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q17" value="2"> <span>② 숨은 동작이 많아져 추적이 어려워짐</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q17" value="3"> <span>③ 보안 강화</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q17" value="4"> <span>④ 없음</span></label>
+
+---
+
+**18.** 검증에 실패한 데이터만 따로 모아 두는 처리는?
+
+<label class="quiz-choice"><input type="radio" name="week07-q18" value="1"> <span>① 격리(quarantine)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q18" value="2"> <span>② 인덱싱</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q18" value="3"> <span>③ 정규화</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q18" value="4"> <span>④ 크롤링</span></label>
+
+---
+
+**19.** 데이터의 열 구조(형식·이름)가 바뀌었는지 확인하는 검증은?
+
+<label class="quiz-choice"><input type="radio" name="week07-q19" value="1"> <span>① 스키마 검증</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q19" value="2"> <span>② 중복 검증</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q19" value="3"> <span>③ 인덱스 검증</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q19" value="4"> <span>④ 속도 검증</span></label>
+
+---
+
+**20.** 데이터 검증이 소프트웨어 개발의 무엇과 닮았는가?
+
+<label class="quiz-choice"><input type="radio" name="week07-q20" value="1"> <span>① 배포</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q20" value="2"> <span>② 테스트</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q20" value="3"> <span>③ 디자인</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week07-q20" value="4"> <span>④ 회의</span></label>
+

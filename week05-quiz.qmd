@@ -1,0 +1,242 @@
+# 5주차 연습문제
+
+각 문항에서 가장 적절한 답 하나를 선택하세요. 선택 버튼은 다시 클릭하거나 다른 선택지를 눌러 변경할 수 있습니다.
+
+**1.** EDA(탐색적 데이터 분석)의 주된 목적은?
+
+<label class="quiz-choice"><input type="radio" name="week05-q1" value="1"> <span>① 모델을 배포한다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q1" value="2"> <span>② 데이터의 생김새&#183;분포&#183;이상함을 발견한다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q1" value="3"> <span>③ 웹페이지를 만든다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q1" value="4"> <span>④ 데이터를 삭제한다</span></label>
+
+---
+
+**2.** EDA 개념을 제안한 통계학자는?
+
+<label class="quiz-choice"><input type="radio" name="week05-q2" value="1"> <span>① 가우스</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q2" value="2"> <span>② 존 튜키</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q2" value="3"> <span>③ 뉴턴</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q2" value="4"> <span>④ 튜링</span></label>
+
+---
+
+**3.** 데이터의 "중심"을 나타내는 통계량이 아닌 것은?
+
+<label class="quiz-choice"><input type="radio" name="week05-q3" value="1"> <span>① 평균</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q3" value="2"> <span>② 중앙값</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q3" value="3"> <span>③ 최빈값</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q3" value="4"> <span>④ 표준편차</span></label>
+
+---
+
+**4.** 이상값에 크게 흔들리지 않아 더 튼튼한 중심 통계량은?
+
+<label class="quiz-choice"><input type="radio" name="week05-q4" value="1"> <span>① 평균</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q4" value="2"> <span>② 중앙값</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q4" value="3"> <span>③ 합계</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q4" value="4"> <span>④ 최댓값</span></label>
+
+---
+
+**5.** 데이터의 "퍼짐"을 나타내는 통계량은?
+
+<label class="quiz-choice"><input type="radio" name="week05-q5" value="1"> <span>① 표준편차</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q5" value="2"> <span>② 최빈값</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q5" value="3"> <span>③ 개수</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q5" value="4"> <span>④ 이름</span></label>
+
+---
+
+**6.** SQL에서 결측값은 무엇으로 표현되는가?
+
+<label class="quiz-choice"><input type="radio" name="week05-q6" value="1"> <span>① 0</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q6" value="2"> <span>② 빈 문자열</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q6" value="3"> <span>③ NULL</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q6" value="4"> <span>④ -1</span></label>
+
+---
+
+**7.** 결측값을 찾는 SQL 조건은?
+
+<label class="quiz-choice"><input type="radio" name="week05-q7" value="1"> <span>① WHERE 열 = 0</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q7" value="2"> <span>② WHERE 열 IS NULL</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q7" value="3"> <span>③ WHERE 열 &gt; 0</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q7" value="4"> <span>④ WHERE 열 = &#39;NULL&#39;</span></label>
+
+---
+
+**8.** 결측값은 1주차의 어떤 품질 지표와 관련되는가?
+
+<label class="quiz-choice"><input type="radio" name="week05-q8" value="1"> <span>① 완전성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q8" value="2"> <span>② 유일성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q8" value="3"> <span>③ 다양성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q8" value="4"> <span>④ 정확성</span></label>
+
+---
+
+**9.** "나이 = 250"처럼 정해진 범위를 벗어난 값은 주로 어떤 지표의 문제인가?
+
+<label class="quiz-choice"><input type="radio" name="week05-q9" value="1"> <span>① 완전성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q9" value="2"> <span>② 유효성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q9" value="3"> <span>③ 유일성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q9" value="4"> <span>④ 일관성</span></label>
+
+---
+
+**10.** IQR은 무엇에 해당하는 개념인가?
+
+<label class="quiz-choice"><input type="radio" name="week05-q10" value="1"> <span>① 평균의 제곱</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q10" value="2"> <span>② 사분위 범위(Q3 − Q1)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q10" value="3"> <span>③ 최댓값</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q10" value="4"> <span>④ 결측률</span></label>
+
+---
+
+**11.** IQR 규칙에서 이상값 후보의 상한은?
+
+<label class="quiz-choice"><input type="radio" name="week05-q11" value="1"> <span>① Q1 − 1.5&#215;IQR</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q11" value="2"> <span>② Q3 + 1.5&#215;IQR</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q11" value="3"> <span>③ 평균 + 1</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q11" value="4"> <span>④ 최댓값</span></label>
+
+---
+
+**12.** 이상값을 무조건 삭제하면 안 되는 이유의 예로 알맞은 것은?
+
+<label class="quiz-choice"><input type="radio" name="week05-q12" value="1"> <span>① 삭제가 어려워서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q12" value="2"> <span>② 부정 거래 탐지에서는 튀는 값이 정답일 수 있어서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q12" value="3"> <span>③ 속도가 느려서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q12" value="4"> <span>④ 이유 없음</span></label>
+
+---
+
+**13.** 열별 결측률·고유값·최소·최대 등을 한꺼번에 정리하는 활동은?
+
+<label class="quiz-choice"><input type="radio" name="week05-q13" value="1"> <span>① 모델링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q13" value="2"> <span>② 데이터 프로파일링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q13" value="3"> <span>③ 크롤링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q13" value="4"> <span>④ 인덱싱</span></label>
+
+---
+
+**14.** 범주형 데이터에서 중심을 나타내는 대표값은?
+
+<label class="quiz-choice"><input type="radio" name="week05-q14" value="1"> <span>① 평균</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q14" value="2"> <span>② 최빈값(mode)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q14" value="3"> <span>③ 표준편차</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q14" value="4"> <span>④ 중앙값</span></label>
+
+---
+
+**15.** 값의 종류가 몇 개인지를 뜻하는 개념은?
+
+<label class="quiz-choice"><input type="radio" name="week05-q15" value="1"> <span>① 고유값 개수(cardinality)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q15" value="2"> <span>② 결측률</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q15" value="3"> <span>③ 평균</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q15" value="4"> <span>④ 범위</span></label>
+
+---
+
+**16.** "상관은 인과가 아니다"가 뜻하는 바는?
+
+<label class="quiz-choice"><input type="radio" name="week05-q16" value="1"> <span>① 함께 움직여도 원인&#183;결과는 아닐 수 있다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q16" value="2"> <span>② 상관은 항상 인과다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q16" value="3"> <span>③ 상관은 무의미하다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q16" value="4"> <span>④ 인과가 곧 상관이다</span></label>
+
+---
+
+**17.** 앤스컴(Anscombe)의 사례가 주는 교훈은?
+
+<label class="quiz-choice"><input type="radio" name="week05-q17" value="1"> <span>① 숫자만 믿지 말고 그림도 그려 보라</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q17" value="2"> <span>② 그림은 불필요하다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q17" value="3"> <span>③ 평균이 전부다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q17" value="4"> <span>④ 표준편차만 보면 된다</span></label>
+
+---
+
+**18.** 값의 분포를 막대로 보여 주는 그림은?
+
+<label class="quiz-choice"><input type="radio" name="week05-q18" value="1"> <span>① 히스토그램</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q18" value="2"> <span>② 원형 차트만</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q18" value="3"> <span>③ 표</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q18" value="4"> <span>④ 지도</span></label>
+
+---
+
+**19.** EDA가 "품질 점검의 첫 단계"인 이유는?
+
+<label class="quiz-choice"><input type="radio" name="week05-q19" value="1"> <span>① 모델 성능을 높여서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q19" value="2"> <span>② 완전성&#183;유효성 등 품질 문제를 실제로 측정하기 때문</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q19" value="3"> <span>③ 데이터를 늘려서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q19" value="4"> <span>④ 관련 없음</span></label>
+
+---
+
+**20.** EDA에서 발견한 문제를 기록으로 남기는 이유는?
+
+<label class="quiz-choice"><input type="radio" name="week05-q20" value="1"> <span>① 다음 단계 정제의 설계도가 되고 협업&#183;추적이 쉬워져서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q20" value="2"> <span>② 저장 공간 절약</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q20" value="3"> <span>③ 속도 향상</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week05-q20" value="4"> <span>④ 이유 없음</span></label>
+

@@ -1,0 +1,242 @@
+# 8주차 연습문제 (중간 종합)
+
+각 문항에서 가장 적절한 답 하나를 선택하세요. 선택 버튼은 다시 클릭하거나 다른 선택지를 눌러 변경할 수 있습니다.
+
+**1.** 데이터 파이프라인의 다섯 단계 순서로 옳은 것은?
+
+<label class="quiz-choice"><input type="radio" name="week08-q1" value="1"> <span>① 정제→수집→적재→검증→라벨링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q1" value="2"> <span>② 수집→적재→정제→검증→라벨링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q1" value="3"> <span>③ 검증→수집→정제→적재→라벨링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q1" value="4"> <span>④ 적재→정제→수집→라벨링→검증</span></label>
+
+---
+
+**2.** ELT가 ETL과 다른 핵심은?
+
+<label class="quiz-choice"><input type="radio" name="week08-q2" value="1"> <span>① 언어가 다름</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q2" value="2"> <span>② 원본을 먼저 적재하고 저장소 안에서 변환</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q2" value="3"> <span>③ 검증이 없음</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q2" value="4"> <span>④ 라벨이 다름</span></label>
+
+---
+
+**3.** 정형 데이터의 예는?
+
+<label class="quiz-choice"><input type="radio" name="week08-q3" value="1"> <span>① 이미지</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q3" value="2"> <span>② 음성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q3" value="3"> <span>③ CSV&#183;관계형 테이블</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q3" value="4"> <span>④ 자유 텍스트</span></label>
+
+---
+
+**4.** 반정형 데이터의 대표 형식은?
+
+<label class="quiz-choice"><input type="radio" name="week08-q4" value="1"> <span>① JSON</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q4" value="2"> <span>② PNG</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q4" value="3"> <span>③ MP3</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q4" value="4"> <span>④ MP4</span></label>
+
+---
+
+**5.** 크롤링 시 확인해야 하는 규칙 파일은?
+
+<label class="quiz-choice"><input type="radio" name="week08-q5" value="1"> <span>① index.html</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q5" value="2"> <span>② robots.txt</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q5" value="3"> <span>③ main.py</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q5" value="4"> <span>④ style.css</span></label>
+
+---
+
+**6.** HTTP 상태 코드 429의 의미는?
+
+<label class="quiz-choice"><input type="radio" name="week08-q6" value="1"> <span>① 성공</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q6" value="2"> <span>② 요청 과다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q6" value="3"> <span>③ 없음</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q6" value="4"> <span>④ 서버 오류</span></label>
+
+---
+
+**7.** "있으면 갱신, 없으면 삽입"은?
+
+<label class="quiz-choice"><input type="radio" name="week08-q7" value="1"> <span>① 조인</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q7" value="2"> <span>② 업서트</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q7" value="3"> <span>③ 인덱스</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q7" value="4"> <span>④ 롤백</span></label>
+
+---
+
+**8.** 같은 작업을 여러 번 해도 결과가 같은 성질은?
+
+<label class="quiz-choice"><input type="radio" name="week08-q8" value="1"> <span>① 원자성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q8" value="2"> <span>② 멱등성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q8" value="3"> <span>③ 유일성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q8" value="4"> <span>④ 완전성</span></label>
+
+---
+
+**9.** 사건·측정값을 담는 테이블은?
+
+<label class="quiz-choice"><input type="radio" name="week08-q9" value="1"> <span>① 디멘션</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q9" value="2"> <span>② 팩트</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q9" value="3"> <span>③ 스테이징</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q9" value="4"> <span>④ 인덱스</span></label>
+
+---
+
+**10.** EDA의 목적은?
+
+<label class="quiz-choice"><input type="radio" name="week08-q10" value="1"> <span>① 배포</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q10" value="2"> <span>② 데이터의 분포&#183;이상 발견</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q10" value="3"> <span>③ 삭제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q10" value="4"> <span>④ 암호화</span></label>
+
+---
+
+**11.** SQL에서 결측을 찾는 조건은?
+
+<label class="quiz-choice"><input type="radio" name="week08-q11" value="1"> <span>① =0</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q11" value="2"> <span>② IS NULL</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q11" value="3"> <span>③ &gt;0</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q11" value="4"> <span>④ =&#39;NULL&#39;</span></label>
+
+---
+
+**12.** IQR 규칙에서 이상값 상한은?
+
+<label class="quiz-choice"><input type="radio" name="week08-q12" value="1"> <span>① Q1−1.5IQR</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q12" value="2"> <span>② Q3+1.5IQR</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q12" value="3"> <span>③ 평균</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q12" value="4"> <span>④ 최댓값</span></label>
+
+---
+
+**13.** 앞뒤 공백을 제거하는 함수는?
+
+<label class="quiz-choice"><input type="radio" name="week08-q13" value="1"> <span>① TRIM</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q13" value="2"> <span>② SUM</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q13" value="3"> <span>③ CAST</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q13" value="4"> <span>④ JOIN</span></label>
+
+---
+
+**14.** 결측을 대체값으로 바꾸는 함수는?
+
+<label class="quiz-choice"><input type="radio" name="week08-q14" value="1"> <span>① COALESCE</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q14" value="2"> <span>② DISTINCT</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q14" value="3"> <span>③ COUNT</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q14" value="4"> <span>④ UPPER</span></label>
+
+---
+
+**15.** 값의 범위를 강제하는 제약 조건은?
+
+<label class="quiz-choice"><input type="radio" name="week08-q15" value="1"> <span>① UNIQUE</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q15" value="2"> <span>② CHECK</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q15" value="3"> <span>③ NOT NULL</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q15" value="4"> <span>④ DEFAULT</span></label>
+
+---
+
+**16.** 검증 테스트의 본질은?
+
+<label class="quiz-choice"><input type="radio" name="week08-q16" value="1"> <span>① 문제 행 개수를 세는 쿼리</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q16" value="2"> <span>② 데이터 삭제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q16" value="3"> <span>③ 모델 학습</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q16" value="4"> <span>④ 화면 그리기</span></label>
+
+---
+
+**17.** 통합 파이프라인에서 검증 실패(치명) 시 올바른 대응은?
+
+<label class="quiz-choice"><input type="radio" name="week08-q17" value="1"> <span>① 그냥 프로덕션 적재</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q17" value="2"> <span>② 정제로 되돌아가 보정 후 재검증</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q17" value="3"> <span>③ 데이터 삭제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q17" value="4"> <span>④ 무시</span></label>
+
+---
+
+**18.** 각 단계를 독립 함수로 나누는 것을 부르는 말은?
+
+<label class="quiz-choice"><input type="radio" name="week08-q18" value="1"> <span>① 모듈화</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q18" value="2"> <span>② 인덱싱</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q18" value="3"> <span>③ 크롤링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q18" value="4"> <span>④ 정규화</span></label>
+
+---
+
+**19.** 데이터가 원천에서 산출물까지 흐르는 경로를 뜻하는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week08-q19" value="1"> <span>① 데이터 계보(lineage)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q19" value="2"> <span>② 페이지네이션</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q19" value="3"> <span>③ 인덱스</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q19" value="4"> <span>④ 커서</span></label>
+
+---
+
+**20.** NIA가 규정한, 전체 공정을 초기 데이터로 한 바퀴 돌려 보는 절차는?
+
+<label class="quiz-choice"><input type="radio" name="week08-q20" value="1"> <span>① 페이지네이션</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q20" value="2"> <span>② 1-Cycle 자가점검</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q20" value="3"> <span>③ 인덱싱</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week08-q20" value="4"> <span>④ 크롤링</span></label>
+

@@ -1,0 +1,242 @@
+# 13주차 연습문제
+
+각 문항에서 가장 적절한 답 하나를 선택하세요. 선택 버튼은 다시 클릭하거나 다른 선택지를 눌러 변경할 수 있습니다.
+
+**1.** 대부분의 머신러닝 모델이 입력으로 받는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week13-q1" value="1"> <span>① 글자</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q1" value="2"> <span>② 숫자</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q1" value="3"> <span>③ 이미지 파일명</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q1" value="4"> <span>④ 색 이름</span></label>
+
+---
+
+**2.** 범주형(글자) 데이터를 숫자로 바꾸는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week13-q2" value="1"> <span>① 스케일링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q2" value="2"> <span>② 인코딩</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q2" value="3"> <span>③ 증강</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q2" value="4"> <span>④ 분할</span></label>
+
+---
+
+**3.** 각 범주에 번호를 매기는 인코딩은?
+
+<label class="quiz-choice"><input type="radio" name="week13-q3" value="1"> <span>① 원-핫 인코딩</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q3" value="2"> <span>② 라벨 인코딩</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q3" value="3"> <span>③ 표준화</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q3" value="4"> <span>④ 정규화</span></label>
+
+---
+
+**4.** 각 범주마다 0/1 열을 만드는 인코딩은?
+
+<label class="quiz-choice"><input type="radio" name="week13-q4" value="1"> <span>① 라벨 인코딩</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q4" value="2"> <span>② 원-핫 인코딩</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q4" value="3"> <span>③ Min-Max</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q4" value="4"> <span>④ 증강</span></label>
+
+---
+
+**5.** 순서가 없는 범주에 라벨 인코딩이 부적합한 이유는?
+
+<label class="quiz-choice"><input type="radio" name="week13-q5" value="1"> <span>① 느려서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q5" value="2"> <span>② 모델이 없는 순서(크기)를 만들어 오해할 수 있어서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q5" value="3"> <span>③ 저장이 커서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q5" value="4"> <span>④ 색이 달라서</span></label>
+
+---
+
+**6.** SQL에서 원-핫 인코딩을 구현하는 구문은?
+
+<label class="quiz-choice"><input type="radio" name="week13-q6" value="1"> <span>① TRIM</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q6" value="2"> <span>② CASE WHEN</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q6" value="3"> <span>③ COUNT</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q6" value="4"> <span>④ JOIN</span></label>
+
+---
+
+**7.** 숫자 열의 크기 범위를 비슷하게 맞추는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week13-q7" value="1"> <span>① 인코딩</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q7" value="2"> <span>② 스케일링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q7" value="3"> <span>③ 라벨링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q7" value="4"> <span>④ 크롤링</span></label>
+
+---
+
+**8.** Min-Max 정규화의 공식은?
+
+<label class="quiz-choice"><input type="radio" name="week13-q8" value="1"> <span>① (값−평균)/표준편차</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q8" value="2"> <span>② (값−최소)/(최대−최소)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q8" value="3"> <span>③ 값&#215;2</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q8" value="4"> <span>④ 값+1</span></label>
+
+---
+
+**9.** 표준화(Z-점수)의 공식은?
+
+<label class="quiz-choice"><input type="radio" name="week13-q9" value="1"> <span>① (값−최소)/(최대−최소)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q9" value="2"> <span>② (값−평균)/표준편차</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q9" value="3"> <span>③ 값/최대</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q9" value="4"> <span>④ 값−1</span></label>
+
+---
+
+**10.** 이상값의 영향을 덜 받는 스케일링은?
+
+<label class="quiz-choice"><input type="radio" name="week13-q10" value="1"> <span>① Min-Max</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q10" value="2"> <span>② 표준화(Z-점수)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q10" value="3"> <span>③ 둘 다 같음</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q10" value="4"> <span>④ 없음</span></label>
+
+---
+
+**11.** 기존 데이터로 새로운 변수를 만드는 작업은?
+
+<label class="quiz-choice"><input type="radio" name="week13-q11" value="1"> <span>① 스케일링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q11" value="2"> <span>② 특성 공학</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q11" value="3"> <span>③ 인코딩</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q11" value="4"> <span>④ 분할</span></label>
+
+---
+
+**12.** 여러 특성 중 무엇을 넣을지 고르는 작업은?
+
+<label class="quiz-choice"><input type="radio" name="week13-q12" value="1"> <span>① 특성 선택</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q12" value="2"> <span>② 인코딩</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q12" value="3"> <span>③ 증강</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q12" value="4"> <span>④ 스케일링</span></label>
+
+---
+
+**13.** 적은 클래스의 데이터를 늘리는 기법은?
+
+<label class="quiz-choice"><input type="radio" name="week13-q13" value="1"> <span>① 언더샘플링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q13" value="2"> <span>② 오버샘플링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q13" value="3"> <span>③ 인코딩</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q13" value="4"> <span>④ 인덱싱</span></label>
+
+---
+
+**14.** 준비된 데이터를 나누는 세 덩어리는?
+
+<label class="quiz-choice"><input type="radio" name="week13-q14" value="1"> <span>① 학습&#183;검증&#183;평가</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q14" value="2"> <span>② 상&#183;중&#183;하</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q14" value="3"> <span>③ 과거&#183;현재&#183;미래</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q14" value="4"> <span>④ 빨강&#183;초록&#183;파랑</span></label>
+
+---
+
+**15.** 평가셋을 학습에 쓰면 안 되는 이유는?
+
+<label class="quiz-choice"><input type="radio" name="week13-q15" value="1"> <span>① 느려서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q15" value="2"> <span>② 성능이 과대평가되기 때문</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q15" value="3"> <span>③ 저장이 커서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q15" value="4"> <span>④ 색이 달라서</span></label>
+
+---
+
+**16.** 평가셋 정보가 학습에 새어 들어가는 문제를 부르는 말은?
+
+<label class="quiz-choice"><input type="radio" name="week13-q16" value="1"> <span>① 데이터 누수(data leakage)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q16" value="2"> <span>② 멱등성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q16" value="3"> <span>③ 정규화</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q16" value="4"> <span>④ 인덱싱</span></label>
+
+---
+
+**17.** 스케일링에 필요한 최소·최대는 어디서 구해야 누수를 막는가?
+
+<label class="quiz-choice"><input type="radio" name="week13-q17" value="1"> <span>① 전체 데이터</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q17" value="2"> <span>② 학습셋만</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q17" value="3"> <span>③ 평가셋만</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q17" value="4"> <span>④ 아무 데나</span></label>
+
+---
+
+**18.** 학점 등급(A,B,C)처럼 순서가 있는 범주에 적합한 인코딩은?
+
+<label class="quiz-choice"><input type="radio" name="week13-q18" value="1"> <span>① 순서를 담은 인코딩</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q18" value="2"> <span>② 무작위 인코딩</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q18" value="3"> <span>③ 원-핫만</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q18" value="4"> <span>④ 삭제</span></label>
+
+---
+
+**19.** 시계열 데이터를 학습·평가로 나눌 때 올바른 방법은?
+
+<label class="quiz-choice"><input type="radio" name="week13-q19" value="1"> <span>① 무작위로 섞기</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q19" value="2"> <span>② 시간 순서대로(과거 학습, 미래 평가)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q19" value="3"> <span>③ 역순</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q19" value="4"> <span>④ 상관없음</span></label>
+
+---
+
+**20.** 클래스 불균형이 있을 때 무작위 대신 쓰면 좋은 분할은?
+
+<label class="quiz-choice"><input type="radio" name="week13-q20" value="1"> <span>① 층화 분할(클래스 비율 유지)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q20" value="2"> <span>② 역순 분할</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q20" value="3"> <span>③ 삭제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week13-q20" value="4"> <span>④ 압축</span></label>
+

@@ -1,0 +1,7 @@
+/.quarto/
+/_book/
+/.venv/
+__pycache__/
+*.db
+*.sqlite
+*.sqlite3

@@ -1,0 +1,242 @@
+# 11주차 연습문제
+
+각 문항에서 가장 적절한 답 하나를 선택하세요. 선택 버튼은 다시 클릭하거나 다른 선택지를 눌러 변경할 수 있습니다.
+
+**1.** 텍스트와 시계열 데이터가 이미지와 다른 근본 특성은?
+
+<label class="quiz-choice"><input type="radio" name="week11-q1" value="1"> <span>① 색이 없다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q1" value="2"> <span>② 순서(방향)와 맥락이 중요하다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q1" value="3"> <span>③ 크기가 작다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q1" value="4"> <span>④ 저장이 쉽다</span></label>
+
+---
+
+**2.** 문장 전체에 감정=긍정을 붙이는 것은 어느 층위인가?
+
+<label class="quiz-choice"><input type="radio" name="week11-q2" value="1"> <span>① 구간 수준</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q2" value="2"> <span>② 문서 수준</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q2" value="3"> <span>③ 픽셀 수준</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q2" value="4"> <span>④ 이미지 수준</span></label>
+
+---
+
+**3.** "삼성전자=기관, 서울=지명"처럼 특정 구간에 붙이는 라벨은?
+
+<label class="quiz-choice"><input type="radio" name="week11-q3" value="1"> <span>① 문서 분류</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q3" value="2"> <span>② 개체명 인식(NER)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q3" value="3"> <span>③ 이미지 분류</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q3" value="4"> <span>④ 회귀</span></label>
+
+---
+
+**4.** 텍스트 구간을 표시하는 두 숫자는?
+
+<label class="quiz-choice"><input type="radio" name="week11-q4" value="1"> <span>① (x, y)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q4" value="2"> <span>② (start, end) 오프셋</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q4" value="3"> <span>③ (r, g, b)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q4" value="4"> <span>④ (위도, 경도)</span></label>
+
+---
+
+**5.** 문자 오프셋(character offset)이란?
+
+<label class="quiz-choice"><input type="radio" name="week11-q5" value="1"> <span>① 파일 크기</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q5" value="2"> <span>② 글자의 위치 번호</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q5" value="3"> <span>③ 색상 값</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q5" value="4"> <span>④ 시간</span></label>
+
+---
+
+**6.** 이미지 바운딩 박스 `(x,y,w,h)`에 대응하는 텍스트 구간 표현은?
+
+<label class="quiz-choice"><input type="radio" name="week11-q6" value="1"> <span>① (start, end)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q6" value="2"> <span>② (w, h)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q6" value="3"> <span>③ (r, g)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q6" value="4"> <span>④ 없음</span></label>
+
+---
+
+**7.** 시계열(time series) 데이터의 예가 아닌 것은?
+
+<label class="quiz-choice"><input type="radio" name="week11-q7" value="1"> <span>① 심박수</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q7" value="2"> <span>② 주가</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q7" value="3"> <span>③ CPU 사용률</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q7" value="4"> <span>④ 고정된 로고 이미지</span></label>
+
+---
+
+**8.** 시계열 라벨링에서 가장 흔한 형태는?
+
+<label class="quiz-choice"><input type="radio" name="week11-q8" value="1"> <span>① 픽셀 칠하기</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q8" value="2"> <span>② 이상&#183;이벤트 시간 구간 표시</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q8" value="3"> <span>③ 색상 지정</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q8" value="4"> <span>④ 파일 압축</span></label>
+
+---
+
+**9.** 시계열 구간 라벨을 표시하는 두 값은?
+
+<label class="quiz-choice"><input type="radio" name="week11-q9" value="1"> <span>① (start_ts, end_ts) 시각</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q9" value="2"> <span>② (x, y)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q9" value="3"> <span>③ (w, h)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q9" value="4"> <span>④ (r, g, b)</span></label>
+
+---
+
+**10.** 텍스트·시계열·음성 라벨링을 관통하는 공통 원리는?
+
+<label class="quiz-choice"><input type="radio" name="week11-q10" value="1"> <span>① 구간에 라벨을 붙인다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q10" value="2"> <span>② 이미지를 압축한다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q10" value="3"> <span>③ 데이터를 삭제한다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q10" value="4"> <span>④ 색을 칠한다</span></label>
+
+---
+
+**11.** NER 라벨에서 오프셋이 한 글자 어긋나면?
+
+<label class="quiz-choice"><input type="radio" name="week11-q11" value="1"> <span>① 문제 없음</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q11" value="2"> <span>② 라벨이 엉뚱한 글자를 가리켜 망가짐</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q11" value="3"> <span>③ 속도 향상</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q11" value="4"> <span>④ 색이 바뀜</span></label>
+
+---
+
+**12.** 저장한 오프셋으로 원본 글자를 잘라 `surface`와 비교하는 작업은?
+
+<label class="quiz-choice"><input type="radio" name="week11-q12" value="1"> <span>① 삭제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q12" value="2"> <span>② 오프셋 정합성 검증</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q12" value="3"> <span>③ 정렬</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q12" value="4"> <span>④ 압축</span></label>
+
+---
+
+**13.** `CHECK(end > start)` 제약의 목적은?
+
+<label class="quiz-choice"><input type="radio" name="week11-q13" value="1"> <span>① 끝이 시작보다 앞인 잘못된 구간 차단</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q13" value="2"> <span>② 속도 향상</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q13" value="3"> <span>③ 색 지정</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q13" value="4"> <span>④ 정렬</span></label>
+
+---
+
+**14.** 시간 구간에 속한 데이터를 뽑는 SQL 표현은?
+
+<label class="quiz-choice"><input type="radio" name="week11-q14" value="1"> <span>① GROUP BY</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q14" value="2"> <span>② ts BETWEEN start_ts AND end_ts</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q14" value="3"> <span>③ TRIM</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q14" value="4"> <span>④ DISTINCT</span></label>
+
+---
+
+**15.** 텍스트 오프셋 질의와 가장 유사한 시계열 표현은?
+
+<label class="quiz-choice"><input type="radio" name="week11-q15" value="1"> <span>① BETWEEN 시간 구간 질의</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q15" value="2"> <span>② COUNT</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q15" value="3"> <span>③ DELETE</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q15" value="4"> <span>④ INDEX</span></label>
+
+---
+
+**16.** 구간 라벨을 저장하는 스키마 설계로 알맞은 것은?
+
+<label class="quiz-choice"><input type="radio" name="week11-q16" value="1"> <span>① 문서&#183;유형&#183;구간 테이블 분리</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q16" value="2"> <span>② 한 셀에 모두</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q16" value="3"> <span>③ 저장 안 함</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q16" value="4"> <span>④ 이미지로 변환</span></label>
+
+---
+
+**17.** 한국어 텍스트 라벨링에서 특히 까다로운 점은?
+
+<label class="quiz-choice"><input type="radio" name="week11-q17" value="1"> <span>① 조사 처리 등 단어 경계 문제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q17" value="2"> <span>② 색상</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q17" value="3"> <span>③ 파일 크기</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q17" value="4"> <span>④ 화면 밝기</span></label>
+
+---
+
+**18.** 시계열 라벨링이 어려운 이유로 알맞은 것은?
+
+<label class="quiz-choice"><input type="radio" name="week11-q18" value="1"> <span>① 앞뒤 맥락과 주기성을 함께 봐야 판단 가능</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q18" value="2"> <span>② 색이 없어서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q18" value="3"> <span>③ 저장이 커서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q18" value="4"> <span>④ 이유 없음</span></label>
+
+---
+
+**19.** 음성 데이터가 라벨링에서 시계열과 같은 원리로 다뤄지는 이유는?
+
+<label class="quiz-choice"><input type="radio" name="week11-q19" value="1"> <span>① 시간에 따라 변하는 1차원 데이터라서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q19" value="2"> <span>② 이미지라서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q19" value="3"> <span>③ 표라서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q19" value="4"> <span>④ 관련 없음</span></label>
+
+---
+
+**20.** 텍스트를 정제(공백 제거 등)한 뒤 라벨의 오프셋은?
+
+<label class="quiz-choice"><input type="radio" name="week11-q20" value="1"> <span>① 그대로 둔다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q20" value="2"> <span>② 밀려서 다시 조정해야 한다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q20" value="3"> <span>③ 사라진다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week11-q20" value="4"> <span>④ 색이 바뀐다</span></label>
+

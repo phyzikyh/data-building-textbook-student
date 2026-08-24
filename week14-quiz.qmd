@@ -1,0 +1,242 @@
+# 14주차 연습문제
+
+각 문항에서 가장 적절한 답 하나를 선택하세요. 선택 버튼은 다시 클릭하거나 다른 선택지를 눌러 변경할 수 있습니다.
+
+**1.** 베이스라인 모델(baseline model)의 목적은?
+
+<label class="quiz-choice"><input type="radio" name="week14-q1" value="1"> <span>① 최고 성능 달성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q1" value="2"> <span>② 최소 기준선 확인&#183;데이터가 쓸 만한지 검증</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q1" value="3"> <span>③ 데이터 삭제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q1" value="4"> <span>④ 크롤링</span></label>
+
+---
+
+**2.** 이 과목에서 모델링의 진짜 목적은?
+
+<label class="quiz-choice"><input type="radio" name="week14-q2" value="1"> <span>① 정교한 모델 자랑</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q2" value="2"> <span>② 우리가 만든 데이터의 품질을 확인</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q2" value="3"> <span>③ 서버 증설</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q2" value="4"> <span>④ 웹 제작</span></label>
+
+---
+
+**3.** 실습에서 데이터 저장소와 모델 도구는 각각 무엇인가?
+
+<label class="quiz-choice"><input type="radio" name="week14-q3" value="1"> <span>① SQLite / scikit-learn</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q3" value="2"> <span>② 엑셀 / 포토샵</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q3" value="3"> <span>③ 워드 / 파워포인트</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q3" value="4"> <span>④ 크롬 / 파이어폭스</span></label>
+
+---
+
+**4.** 예측과 실제를 교차한 표는?
+
+<label class="quiz-choice"><input type="radio" name="week14-q4" value="1"> <span>① 히스토그램</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q4" value="2"> <span>② 혼동 행렬</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q4" value="3"> <span>③ 산점도</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q4" value="4"> <span>④ 파이 차트</span></label>
+
+---
+
+**5.** "이탈인데 정상으로 놓침"은 혼동 행렬의 무엇인가?
+
+<label class="quiz-choice"><input type="radio" name="week14-q5" value="1"> <span>① TP</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q5" value="2"> <span>② TN</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q5" value="3"> <span>③ FP</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q5" value="4"> <span>④ FN</span></label>
+
+---
+
+**6.** "정상인데 이탈로 잘못 봄(거짓 경보)"은?
+
+<label class="quiz-choice"><input type="radio" name="week14-q6" value="1"> <span>① TP</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q6" value="2"> <span>② FP</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q6" value="3"> <span>③ FN</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q6" value="4"> <span>④ TN</span></label>
+
+---
+
+**7.** 정확도(Accuracy)의 공식은?
+
+<label class="quiz-choice"><input type="radio" name="week14-q7" value="1"> <span>① TP/(TP+FP)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q7" value="2"> <span>② (TP+TN)/전체</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q7" value="3"> <span>③ TP/(TP+FN)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q7" value="4"> <span>④ FP/전체</span></label>
+
+---
+
+**8.** 정밀도(Precision)의 공식은?
+
+<label class="quiz-choice"><input type="radio" name="week14-q8" value="1"> <span>① TP/(TP+FP)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q8" value="2"> <span>② TP/(TP+FN)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q8" value="3"> <span>③ (TP+TN)/전체</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q8" value="4"> <span>④ 2PR/(P+R)</span></label>
+
+---
+
+**9.** 재현율(Recall)의 공식은?
+
+<label class="quiz-choice"><input type="radio" name="week14-q9" value="1"> <span>① TP/(TP+FP)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q9" value="2"> <span>② TP/(TP+FN)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q9" value="3"> <span>③ FP/전체</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q9" value="4"> <span>④ TN/전체</span></label>
+
+---
+
+**10.** 정밀도와 재현율의 조화평균은?
+
+<label class="quiz-choice"><input type="radio" name="week14-q10" value="1"> <span>① 정확도</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q10" value="2"> <span>② F1 점수</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q10" value="3"> <span>③ 표준편차</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q10" value="4"> <span>④ 혼동행렬</span></label>
+
+---
+
+**11.** "정상 99%, 암 1%"에서 무조건 정상이라 하면 정확도와 재현율은?
+
+<label class="quiz-choice"><input type="radio" name="week14-q11" value="1"> <span>① 정확도 99%, 재현율 0%</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q11" value="2"> <span>② 둘 다 100%</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q11" value="3"> <span>③ 둘 다 0%</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q11" value="4"> <span>④ 정확도 0%</span></label>
+
+---
+
+**12.** 불균형 데이터에서 정확도만 보면 안 되는 이유는?
+
+<label class="quiz-choice"><input type="radio" name="week14-q12" value="1"> <span>① 계산이 어려워서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q12" value="2"> <span>② 소수 클래스를 못 잡아도 높게 나와서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q12" value="3"> <span>③ 느려서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q12" value="4"> <span>④ 없음</span></label>
+
+---
+
+**13.** 학습 데이터엔 완벽한데 평가에선 나쁜 현상은?
+
+<label class="quiz-choice"><input type="radio" name="week14-q13" value="1"> <span>① 과소적합</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q13" value="2"> <span>② 과적합(overfitting)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q13" value="3"> <span>③ 데이터 누수</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q13" value="4"> <span>④ 멱등성</span></label>
+
+---
+
+**14.** 놓치면 안 되는 암 진단에서 특히 중시해야 하는 지표는?
+
+<label class="quiz-choice"><input type="radio" name="week14-q14" value="1"> <span>① 재현율</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q14" value="2"> <span>② 저장 속도</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q14" value="3"> <span>③ 파일 크기</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q14" value="4"> <span>④ 색상</span></label>
+
+---
+
+**15.** "모델의 성능은 데이터의 거울"이 담은 뜻은?
+
+<label class="quiz-choice"><input type="radio" name="week14-q15" value="1"> <span>① 데이터 품질이 성능을 좌우한다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q15" value="2"> <span>② 모델이 전부다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q15" value="3"> <span>③ 데이터는 무관하다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q15" value="4"> <span>④ 거울이 필요하다</span></label>
+
+---
+
+**16.** scikit-learn에서 모델을 학습시키는 메서드는?
+
+<label class="quiz-choice"><input type="radio" name="week14-q16" value="1"> <span>① predict</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q16" value="2"> <span>② fit</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q16" value="3"> <span>③ commit</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q16" value="4"> <span>④ select</span></label>
+
+---
+
+**17.** 학습된 모델로 새 데이터의 답을 구하는 메서드는?
+
+<label class="quiz-choice"><input type="radio" name="week14-q17" value="1"> <span>① fit</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q17" value="2"> <span>② predict</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q17" value="3"> <span>③ drop</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q17" value="4"> <span>④ join</span></label>
+
+---
+
+**18.** 여러 모델을 공정하게 비교하려면?
+
+<label class="quiz-choice"><input type="radio" name="week14-q18" value="1"> <span>① 같은 학습셋&#183;평가셋&#183;지표로 비교</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q18" value="2"> <span>② 각기 다른 데이터로</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q18" value="3"> <span>③ 무작위로</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q18" value="4"> <span>④ 비교 불가</span></label>
+
+---
+
+**19.** 베이스라인 성능이 형편없을 때 먼저 의심할 것은?
+
+<label class="quiz-choice"><input type="radio" name="week14-q19" value="1"> <span>① 모델만</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q19" value="2"> <span>② 데이터(라벨&#183;특성&#183;편향)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q19" value="3"> <span>③ 인터넷</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q19" value="4"> <span>④ 화면</span></label>
+
+---
+
+**20.** 데이터 중심 인공지능(data-centric AI)의 자세는?
+
+<label class="quiz-choice"><input type="radio" name="week14-q20" value="1"> <span>① 모델만 바꾼다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q20" value="2"> <span>② 성능이 낮으면 데이터 구축 과정을 점검한다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q20" value="3"> <span>③ 데이터를 무시한다</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week14-q20" value="4"> <span>④ 크롤링만 한다</span></label>
+

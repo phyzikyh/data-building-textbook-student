@@ -1,0 +1,242 @@
+# 4주차 연습문제
+
+각 문항에서 가장 적절한 답 하나를 선택하세요. 선택 버튼은 다시 클릭하거나 다른 선택지를 눌러 변경할 수 있습니다.
+
+**1.** 적재(Load) 단계의 핵심 과제로 가장 알맞은 것은?
+
+<label class="quiz-choice"><input type="radio" name="week04-q1" value="1"> <span>① 데이터를 화면에 예쁘게 그리기</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q1" value="2"> <span>② 새&#183;수정&#183;중복 상황에서도 일관되게 쌓기</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q1" value="3"> <span>③ 모델 학습</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q1" value="4"> <span>④ 웹페이지 제작</span></label>
+
+---
+
+**2.** 스테이징 테이블의 역할은?
+
+<label class="quiz-choice"><input type="radio" name="week04-q2" value="1"> <span>① 최종 분석용</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q2" value="2"> <span>② 원천을 가공 없이 받는 임시 창고</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q2" value="3"> <span>③ 백업 전용</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q2" value="4"> <span>④ 인덱스 저장</span></label>
+
+---
+
+**3.** 프로덕션 테이블의 역할은?
+
+<label class="quiz-choice"><input type="radio" name="week04-q3" value="1"> <span>① 임시 저장</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q3" value="2"> <span>② 정제&#183;검증된 믿을 수 있는 최종 저장소</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q3" value="3"> <span>③ 로그 기록</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q3" value="4"> <span>④ 캐시</span></label>
+
+---
+
+**4.** 스테이징과 프로덕션을 나누는 가장 큰 이점은?
+
+<label class="quiz-choice"><input type="radio" name="week04-q4" value="1"> <span>① 화면이 빨라짐</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q4" value="2"> <span>② 원본이 보존되어 언제든 재정제 가능</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q4" value="3"> <span>③ 코드가 짧아짐</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q4" value="4"> <span>④ 인터넷이 빨라짐</span></label>
+
+---
+
+**5.** 매번 전부 지우고 다시 넣는 방식은?
+
+<label class="quiz-choice"><input type="radio" name="week04-q5" value="1"> <span>① 증분 적재</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q5" value="2"> <span>② 전체 적재</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q5" value="3"> <span>③ 업서트</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q5" value="4"> <span>④ 롤백</span></label>
+
+---
+
+**6.** 새로 생기거나 바뀐 것만 넣는 방식은?
+
+<label class="quiz-choice"><input type="radio" name="week04-q6" value="1"> <span>① 전체 적재</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q6" value="2"> <span>② 증분 적재</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q6" value="3"> <span>③ 전수 삭제</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q6" value="4"> <span>④ 캐싱</span></label>
+
+---
+
+**7.** "있으면 갱신, 없으면 삽입"하는 동작을 부르는 말은?
+
+<label class="quiz-choice"><input type="radio" name="week04-q7" value="1"> <span>① 조인</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q7" value="2"> <span>② 업서트(Upsert)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q7" value="3"> <span>③ 인덱싱</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q7" value="4"> <span>④ 커밋</span></label>
+
+---
+
+**8.** 멱등성(idempotency)의 의미는?
+
+<label class="quiz-choice"><input type="radio" name="week04-q8" value="1"> <span>① 실행할 때마다 결과가 달라짐</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q8" value="2"> <span>② 여러 번 실행해도 한 번 실행과 결과가 같음</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q8" value="3"> <span>③ 실행이 실패함</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q8" value="4"> <span>④ 데이터가 늘어남</span></label>
+
+---
+
+**9.** 멱등하지 않은 파이프라인을 3번 실행하면 흔히 생기는 문제는?
+
+<label class="quiz-choice"><input type="radio" name="week04-q9" value="1"> <span>① 데이터가 3배로 중복됨</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q9" value="2"> <span>② 데이터가 삭제됨</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q9" value="3"> <span>③ 속도가 3배</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q9" value="4"> <span>④ 문제 없음</span></label>
+
+---
+
+**10.** 같은 정보를 여러 곳에 반복 저장하지 않도록 설계하는 원리는?
+
+<label class="quiz-choice"><input type="radio" name="week04-q10" value="1"> <span>① 인덱싱</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q10" value="2"> <span>② 정규화</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q10" value="3"> <span>③ 크롤링</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q10" value="4"> <span>④ 캐싱</span></label>
+
+---
+
+**11.** 사건·측정값(주문 금액 등)을 담는 테이블은?
+
+<label class="quiz-choice"><input type="radio" name="week04-q11" value="1"> <span>① 디멘션 테이블</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q11" value="2"> <span>② 팩트 테이블</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q11" value="3"> <span>③ 인덱스 테이블</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q11" value="4"> <span>④ 로그 테이블</span></label>
+
+---
+
+**12.** 팩트를 설명하는 맥락(고객·상품 정보)을 담는 테이블은?
+
+<label class="quiz-choice"><input type="radio" name="week04-q12" value="1"> <span>① 팩트 테이블</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q12" value="2"> <span>② 디멘션 테이블</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q12" value="3"> <span>③ 스테이징 테이블</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q12" value="4"> <span>④ 임시 테이블</span></label>
+
+---
+
+**13.** 팩트 테이블이 디멘션을 참조할 때 쓰는 열은?
+
+<label class="quiz-choice"><input type="radio" name="week04-q13" value="1"> <span>① 기본 키만</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q13" value="2"> <span>② 외래 키(foreign key)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q13" value="3"> <span>③ 인덱스</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q13" value="4"> <span>④ 트리거</span></label>
+
+---
+
+**14.** "존재하지 않는 것을 가리키지 않는다"는 규칙은?
+
+<label class="quiz-choice"><input type="radio" name="week04-q14" value="1"> <span>① 멱등성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q14" value="2"> <span>② 참조 무결성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q14" value="3"> <span>③ 다양성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q14" value="4"> <span>④ 완전성</span></label>
+
+---
+
+**15.** 여러 작업을 "전부 성공 아니면 전부 취소"로 묶는 장치는?
+
+<label class="quiz-choice"><input type="radio" name="week04-q15" value="1"> <span>① 인덱스</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q15" value="2"> <span>② 트랜잭션</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q15" value="3"> <span>③ 조인</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q15" value="4"> <span>④ 커서</span></label>
+
+---
+
+**16.** "전부 아니면 전무"라는 트랜잭션 성질을 부르는 말은?
+
+<label class="quiz-choice"><input type="radio" name="week04-q16" value="1"> <span>① 원자성(atomicity)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q16" value="2"> <span>② 유일성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q16" value="3"> <span>③ 완전성</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q16" value="4"> <span>④ 다양성</span></label>
+
+---
+
+**17.** 특정 열의 검색 속도를 높이는, 책의 색인 같은 자료구조는?
+
+<label class="quiz-choice"><input type="radio" name="week04-q17" value="1"> <span>① 트리거</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q17" value="2"> <span>② 인덱스</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q17" value="3"> <span>③ 커서</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q17" value="4"> <span>④ 조인</span></label>
+
+---
+
+**18.** 외래 키가 있을 때 적재 순서 원칙으로 옳은 것은?
+
+<label class="quiz-choice"><input type="radio" name="week04-q18" value="1"> <span>① 팩트를 먼저</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q18" value="2"> <span>② 디멘션을 먼저 넣고 팩트를 나중에</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q18" value="3"> <span>③ 순서 무관</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q18" value="4"> <span>④ 인덱스를 먼저</span></label>
+
+---
+
+**19.** 원천 제공자와 수신자 사이에 데이터 규격을 약속하는 것은?
+
+<label class="quiz-choice"><input type="radio" name="week04-q19" value="1"> <span>① 데이터 계약(data contract)</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q19" value="2"> <span>② 인덱스</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q19" value="3"> <span>③ 트리거</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q19" value="4"> <span>④ 캐시</span></label>
+
+---
+
+**20.** 여러 행을 묶어 한 번에 적재하면 좋은 점은?
+
+<label class="quiz-choice"><input type="radio" name="week04-q20" value="1"> <span>① 통신 비용이 줄어 빨라짐</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q20" value="2"> <span>② 반드시 느려짐</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q20" value="3"> <span>③ 중복이 생김</span></label>
+
+<label class="quiz-choice"><input type="radio" name="week04-q20" value="4"> <span>④ 관련 없음</span></label>
+
